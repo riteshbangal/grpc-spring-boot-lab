@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: grpc-client
+  grpc:
+    client:
+      channel:
+        greeting:
+          target: ${GRPC_SERVER_TARGET:static://localhost:9090}
+
+grpc:
+  client:
+    demo:
+      enabled: false
+      name: ${GRPC_CLIENT_DEMO_NAME:gRPC learner}
